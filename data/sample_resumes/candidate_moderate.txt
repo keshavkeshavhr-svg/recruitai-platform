@@ -1,0 +1,39 @@
+JANE SMITH
+Email: jane.smith@example.com
+
+SUMMARY
+Software developer with 3 years of experience in Python and web development. Passionate about clean code and learning new technologies.
+
+SKILLS
+- Python, JavaScript, HTML/CSS
+- Django, Flask
+- MySQL, SQLite
+- Git, GitHub
+
+EXPERIENCE
+
+Python Developer | WebDev Co | 2021 - Present
+- Developed web applications using Django framework
+- Created REST APIs for mobile app backend
+- Worked with MySQL database
+- Technologies: Python, Django, MySQL
+
+Junior Developer | CodeFactory | 2020 - 2021
+- Built internal tools using Python and Flask
+- Maintained legacy PHP applications
+- Technologies: Python, Flask, PHP, MySQL
+
+PROJECTS
+
+Personal Blog Platform
+- Built blog platform with Django
+- Implemented user authentication and comments
+- Technologies: Django, SQLite, Bootstrap
+
+Task Management App
+- Created simple task manager with Flask
+- Technologies: Flask, SQLite
+
+EDUCATION
+Bachelor's in Information Technology
+State University | 2020

@@ -1,0 +1,36 @@
+Senior Python Engineer
+
+Company: TechCorp
+Location: Remote
+Type: Full-time
+
+About the Role:
+We are seeking an experienced Senior Python Engineer to join our backend team. You will be responsible for designing and implementing scalable APIs, optimizing database performance, and mentoring junior developers.
+
+Required Skills:
+- 5+ years of professional Python development experience
+- Strong experience with FastAPI or Django
+- Proficiency in SQL and database design (PostgreSQL, MySQL)
+- Experience with RESTful API design and implementation
+- Strong understanding of software design patterns
+- Git version control
+
+Preferred Skills:
+- Experience with Docker and Kubernetes
+- Knowledge of AWS or GCP cloud platforms
+- Familiarity with Redis or other caching solutions
+- Experience with CI/CD pipelines
+- Background in microservices architecture
+
+Responsibilities:
+- Design and develop scalable backend services
+- Write clean, maintainable, and well-tested code
+- Collaborate with frontend developers and product managers
+- Participate in code reviews and architectural discussions
+- Mentor junior engineers
+
+Education:
+Bachelor's degree in Computer Science or equivalent experience
+
+Technologies:
+Python, FastAPI, PostgreSQL, Docker, AWS, Redis, Git

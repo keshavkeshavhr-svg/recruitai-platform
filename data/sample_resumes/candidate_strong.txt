@@ -1,0 +1,47 @@
+JOHN DOE
+Email: john.doe@example.com | Phone: (555) 123-4567
+
+PROFESSIONAL SUMMARY
+Senior Software Engineer with 7 years of experience in Python backend development. Specialized in building scalable microservices and RESTful APIs. Strong background in database optimization and cloud infrastructure.
+
+SKILLS
+Programming: Python, SQL, JavaScript
+Frameworks: FastAPI, Django, Flask
+Databases: PostgreSQL, MySQL, Redis
+Cloud: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes
+Tools: Git, CI/CD, Jenkins
+
+WORK EXPERIENCE
+
+Senior Python Developer | TechStart Inc | 2020 - Present
+- Designed and implemented microservices architecture using FastAPI and Docker
+- Optimized PostgreSQL database queries, reducing response time by 60%
+- Led migration of monolithic application to microservices on AWS
+- Mentored team of 3 junior developers
+- Technologies: Python, FastAPI, PostgreSQL, Docker, Kubernetes, AWS
+
+Python Developer | DataCorp | 2018 - 2020
+- Developed RESTful APIs for data analytics platform using Django
+- Implemented caching layer using Redis, improving performance by 40%
+- Collaborated with frontend team on API design and integration
+- Technologies: Python, Django, MySQL, Redis, Git
+
+Junior Software Engineer | StartupXYZ | 2017 - 2018
+- Built backend services for mobile application using Flask
+- Wrote unit tests achieving 85% code coverage
+- Technologies: Python, Flask, PostgreSQL
+
+PROJECTS
+
+E-commerce Platform Backend
+- Built scalable backend for e-commerce platform handling 100K daily users
+- Implemented payment integration with Stripe API
+- Technologies: FastAPI, PostgreSQL, Redis, Docker, AWS
+
+Real-time Analytics Dashboard
+- Developed real-time data processing pipeline
+- Technologies: Python, PostgreSQL, Redis, WebSocket
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | 2017
